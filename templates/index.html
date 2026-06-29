@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mushroom Classification — Edible or Poisonous?</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="app-header">
+      <div>
+        <p class="kicker">Classification System &middot; Mushrooms</p>
+        <h1 class="app-title">Edible or Poisonous?</h1>
+        <p class="app-subtitle">Decision Tree classifier trained on the UCI Mushroom dataset (8,124 samples, 22 categorical attributes). Describe a mushroom's traits to check if it's safe to eat.</p>
+      </div>
+      <div class="badge-accuracy">Test accuracy <strong>{{ accuracy }}%</strong></div>
+    </header>
+
+    <div class="grid">
+      <!-- Input panel -->
+      <div class="panel">
+        <h2 class="panel-title">Mushroom Attributes</h2>
+        <p class="panel-desc">Showing the 6 most predictive attributes out of 22. The rest are filled in with the most common training value automatically.</p>
+
+        <div class="chip-row">
+          <span class="chip" id="loadEdible">Load edible sample</span>
+          <span class="chip" id="loadPoisonous">Load poisonous sample</span>
+        </div>
+
+        <form id="predictForm">
+          <div class="field-grid">
+            {% for f in fields %}
+            <div class="field">
+              <label for="{{ f.name }}">{{ f.label }}</label>
+              <select id="{{ f.name }}" name="{{ f.name }}">
+                {% for code, friendly in f.options.items() %}
+                <option value="{{ code }}" {% if code == f.default %}selected{% endif %}>{{ friendly }}</option>
+                {% endfor %}
+              </select>
+            </div>
+            {% endfor %}
+          </div>
+
+          <div class="actions-row">
+            <button type="submit" class="btn-primary" id="analyzeBtn">Check Mushroom</button>
+            <button type="reset" class="btn-ghost">Reset</button>
+          </div>
+        </form>
+        <p class="hint">For education/portfolio use only — never eat a wild mushroom based on a model's guess. Always confirm with a mycologist.</p>
+      </div>
+
+      <!-- Result panel -->
+      <div class="panel sticky">
+        <h2 class="panel-title">Prediction</h2>
+        <p class="panel-desc">Result updates instantly via the Flask API — no page reload.</p>
+        <div id="resultArea">
+          <div class="result-empty" id="emptyState">
+            <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3c4.5 0 8 2.5 8 6 0 1-1 2-2 2H6c-1 0-2-1-2-2 0-3.5 3.5-6 8-6Z"/><path d="M9 11v6a3 3 0 0 0 6 0v-6"/></svg>
+            Describe the mushroom's attributes and click Check Mushroom to see the result.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="app-footer">Mushroom Classification &middot; Flask + scikit-learn &middot; Khushi's ML Portfolio</footer>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,369 @@
+{
+  "columns": [
+    "cap-shape",
+    "cap-surface",
+    "cap-color",
+    "bruises",
+    "odor",
+    "gill-attachment",
+    "gill-spacing",
+    "gill-size",
+    "gill-color",
+    "stalk-shape",
+    "stalk-root",
+    "stalk-surface-above-ring",
+    "stalk-surface-below-ring",
+    "stalk-color-above-ring",
+    "stalk-color-below-ring",
+    "veil-type",
+    "veil-color",
+    "ring-number",
+    "ring-type",
+    "spore-print-color",
+    "population",
+    "habitat"
+  ],
+  "attr_info": {
+    "cap-shape": {
+      "label": "Cap Shape",
+      "options": {
+        "b": "Bell",
+        "c": "Conical",
+        "x": "Convex",
+        "f": "Flat",
+        "k": "Knobbed",
+        "s": "Sunken"
+      }
+    },
+    "cap-surface": {
+      "label": "Cap Surface",
+      "options": {
+        "f": "Fibrous",
+        "g": "Grooves",
+        "y": "Scaly",
+        "s": "Smooth"
+      }
+    },
+    "cap-color": {
+      "label": "Cap Color",
+      "options": {
+        "n": "Brown",
+        "b": "Buff",
+        "c": "Cinnamon",
+        "g": "Gray",
+        "r": "Green",
+        "p": "Pink",
+        "u": "Purple",
+        "e": "Red",
+        "w": "White",
+        "y": "Yellow"
+      }
+    },
+    "bruises": {
+      "label": "Bruises",
+      "options": {
+        "t": "Bruises",
+        "f": "No Bruises"
+      }
+    },
+    "odor": {
+      "label": "Odor",
+      "options": {
+        "a": "Almond",
+        "l": "Anise",
+        "c": "Creosote",
+        "y": "Fishy",
+        "f": "Foul",
+        "m": "Musty",
+        "n": "None",
+        "p": "Pungent",
+        "s": "Spicy"
+      }
+    },
+    "gill-attachment": {
+      "label": "Gill Attachment",
+      "options": {
+        "a": "Attached",
+        "d": "Descending",
+        "f": "Free",
+        "n": "Notched"
+      }
+    },
+    "gill-spacing": {
+      "label": "Gill Spacing",
+      "options": {
+        "c": "Close",
+        "w": "Crowded",
+        "d": "Distant"
+      }
+    },
+    "gill-size": {
+      "label": "Gill Size",
+      "options": {
+        "b": "Broad",
+        "n": "Narrow"
+      }
+    },
+    "gill-color": {
+      "label": "Gill Color",
+      "options": {
+        "k": "Black",
+        "n": "Brown",
+        "b": "Buff",
+        "h": "Chocolate",
+        "g": "Gray",
+        "r": "Green",
+        "o": "Orange",
+        "p": "Pink",
+        "u": "Purple",
+        "e": "Red",
+        "w": "White",
+        "y": "Yellow"
+      }
+    },
+    "stalk-shape": {
+      "label": "Stalk Shape",
+      "options": {
+        "e": "Enlarging",
+        "t": "Tapering"
+      }
+    },
+    "stalk-root": {
+      "label": "Stalk Root",
+      "options": {
+        "b": "Bulbous",
+        "c": "Club",
+        "u": "Cup",
+        "e": "Equal",
+        "z": "Rhizomorphs",
+        "r": "Rooted",
+        "?": "Missing"
+      }
+    },
+    "stalk-surface-above-ring": {
+      "label": "Stalk Surface (Above Ring)",
+      "options": {
+        "f": "Fibrous",
+        "y": "Scaly",
+        "k": "Silky",
+        "s": "Smooth"
+      }
+    },
+    "stalk-surface-below-ring": {
+      "label": "Stalk Surface (Below Ring)",
+      "options": {
+        "f": "Fibrous",
+        "y": "Scaly",
+        "k": "Silky",
+        "s": "Smooth"
+      }
+    },
+    "stalk-color-above-ring": {
+      "label": "Stalk Color (Above Ring)",
+      "options": {
+        "n": "Brown",
+        "b": "Buff",
+        "c": "Cinnamon",
+        "g": "Gray",
+        "o": "Orange",
+        "p": "Pink",
+        "e": "Red",
+        "w": "White",
+        "y": "Yellow"
+      }
+    },
+    "stalk-color-below-ring": {
+      "label": "Stalk Color (Below Ring)",
+      "options": {
+        "n": "Brown",
+        "b": "Buff",
+        "c": "Cinnamon",
+        "g": "Gray",
+        "o": "Orange",
+        "p": "Pink",
+        "e": "Red",
+        "w": "White",
+        "y": "Yellow"
+      }
+    },
+    "veil-type": {
+      "label": "Veil Type",
+      "options": {
+        "p": "Partial",
+        "u": "Universal"
+      }
+    },
+    "veil-color": {
+      "label": "Veil Color",
+      "options": {
+        "n": "Brown",
+        "o": "Orange",
+        "w": "White",
+        "y": "Yellow"
+      }
+    },
+    "ring-number": {
+      "label": "Ring Number",
+      "options": {
+        "n": "None",
+        "o": "One",
+        "t": "Two"
+      }
+    },
+    "ring-type": {
+      "label": "Ring Type",
+      "options": {
+        "c": "Cobwebs",
+        "e": "Evanescent",
+        "f": "Flaring",
+        "l": "Large",
+        "n": "None",
+        "p": "Pendant",
+        "s": "Sheathing",
+        "z": "Zone"
+      }
+    },
+    "spore-print-color": {
+      "label": "Spore Print Color",
+      "options": {
+        "k": "Black",
+        "n": "Brown",
+        "b": "Buff",
+        "h": "Chocolate",
+        "r": "Green",
+        "o": "Orange",
+        "u": "Purple",
+        "w": "White",
+        "y": "Yellow"
+      }
+    },
+    "population": {
+      "label": "Population",
+      "options": {
+        "a": "Abundant",
+        "c": "Clustered",
+        "n": "Numerous",
+        "s": "Scattered",
+        "v": "Several",
+        "y": "Solitary"
+      }
+    },
+    "habitat": {
+      "label": "Habitat",
+      "options": {
+        "g": "Grasses",
+        "l": "Leaves",
+        "m": "Meadows",
+        "p": "Paths",
+        "u": "Urban",
+        "w": "Waste",
+        "d": "Woods"
+      }
+    }
+  },
+  "top_features": [
+    "odor",
+    "stalk-root",
+    "stalk-surface-below-ring",
+    "spore-print-color",
+    "population",
+    "gill-size"
+  ],
+  "modes": {
+    "cap-shape": "x",
+    "cap-surface": "y",
+    "cap-color": "n",
+    "bruises": "f",
+    "odor": "n",
+    "gill-attachment": "f",
+    "gill-spacing": "c",
+    "gill-size": "b",
+    "gill-color": "b",
+    "stalk-shape": "t",
+    "stalk-root": "b",
+    "stalk-surface-above-ring": "s",
+    "stalk-surface-below-ring": "s",
+    "stalk-color-above-ring": "w",
+    "stalk-color-below-ring": "w",
+    "veil-type": "p",
+    "veil-color": "w",
+    "ring-number": "o",
+    "ring-type": "p",
+    "spore-print-color": "w",
+    "population": "v",
+    "habitat": "d"
+  },
+  "sample_edible": {
+    "cap-shape": "x",
+    "cap-surface": "s",
+    "cap-color": "y",
+    "bruises": "t",
+    "odor": "a",
+    "gill-attachment": "f",
+    "gill-spacing": "c",
+    "gill-size": "b",
+    "gill-color": "k",
+    "stalk-shape": "e",
+    "stalk-root": "c",
+    "stalk-surface-above-ring": "s",
+    "stalk-surface-below-ring": "s",
+    "stalk-color-above-ring": "w",
+    "stalk-color-below-ring": "w",
+    "veil-type": "p",
+    "veil-color": "w",
+    "ring-number": "o",
+    "ring-type": "p",
+    "spore-print-color": "n",
+    "population": "n",
+    "habitat": "g"
+  },
+  "sample_poisonous": {
+    "cap-shape": "x",
+    "cap-surface": "s",
+    "cap-color": "n",
+    "bruises": "t",
+    "odor": "p",
+    "gill-attachment": "f",
+    "gill-spacing": "c",
+    "gill-size": "n",
+    "gill-color": "k",
+    "stalk-shape": "e",
+    "stalk-root": "e",
+    "stalk-surface-above-ring": "s",
+    "stalk-surface-below-ring": "s",
+    "stalk-color-above-ring": "w",
+    "stalk-color-below-ring": "w",
+    "veil-type": "p",
+    "veil-color": "w",
+    "ring-number": "o",
+    "ring-type": "p",
+    "spore-print-color": "k",
+    "population": "s",
+    "habitat": "u"
+  },
+  "test_accuracy": 1.0,
+  "feature_importance": {
+    "cap-shape": 0.0006155915464542261,
+    "cap-surface": 0.001844060789782437,
+    "cap-color": 0.0,
+    "bruises": 0.0006123461284842398,
+    "odor": 0.6622997163547893,
+    "gill-attachment": 0.0,
+    "gill-spacing": 0.0,
+    "gill-size": 0.005335162972433628,
+    "gill-color": 0.0,
+    "stalk-shape": 0.0,
+    "stalk-root": 0.1793223454592341,
+    "stalk-surface-above-ring": 0.0,
+    "stalk-surface-below-ring": 0.09852758640290789,
+    "stalk-color-above-ring": 0.0,
+    "stalk-color-below-ring": 0.0,
+    "veil-type": 0.0,
+    "veil-color": 0.0,
+    "ring-number": 0.0,
+    "ring-type": 0.0,
+    "spore-print-color": 0.035829573920979046,
+    "population": 0.015613616424935106,
+    "habitat": 0.0
+  }
+}
