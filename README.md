@@ -1,3 +1,5 @@
+**INTERN ID : CITS2421**
+
 # Mushroom Classification — Edible or Poisonous?
 
 A full-stack ML web app that predicts whether a mushroom is **edible** or **poisonous** from 22 categorical attributes, using a **Decision Tree** classifier trained on the classic **UCI Mushroom** dataset.
@@ -49,4 +51,4 @@ python app.py
 Built for educational/portfolio purposes only. Never use this (or any model) to decide whether a real wild mushroom is safe to eat.
 
 ## Author
-Khushi — B.Tech CSE, JUET Guna · Built as part of placement portfolio prep.
+Khushi — B.Tech CSE, JUET Guna.
